@@ -1,4 +1,4 @@
-简单的SSM搭建：http://www.cnblogs.com/xiaoxi/p/6260628.html
+简单的SSM搭建：http://www.cnblogs.com/xiaoxi/p/6260628.html# 
 SSM教程：http://study.163.com/course/courseLearn.htm?courseId=1003862031#/learn/video?lessonId=1004578016&courseId=1003862031
 mvn仓库：http://mvnrepository.com/
 myibatis逆向工程：http://www.mybatis.org/generator/
